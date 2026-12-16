@@ -934,6 +934,76 @@ This research is presented for educational purposes and to assist cryptocurrency
 
 ---
 
+## [54QuantumMiningReckoning](https://github.com/demining/CryptoDeepTools/tree/main/54QuantumMiningReckoning)
+
+
+**Quantum Bitcoin Mining: NISQ, Reversible SHA-256, Hybrid Search, Block Economics, Quantum Entropy**
+
+
+Quantum Mining Reckoning: Can Quantum Computers Break Bitcoin Private Keys or Just Change Mining? The Real Science Behind the Hype. Two very different quantum threats to Bitcoin are constantly mixed up. This video unpacks a CRYPTO DEEP TECH research article and separates what is proven from marketing. Bitcoin private keys in the quantum era. Your coins are protected by elliptic curve cryptography: a private key is a secret scalar, and the public key is derived from it. Shor's algorithm targets exactly this link. With a sufficiently powerful, fault-tolerant quantum computer, it could recover the secret scalar from an exposed public key. That is the real danger for wallet ownership, unlike mining. Today's noisy NISQ machines are far from that scale.
+
+
+**Resources & Documentation**
+
+* Tutorial: https://youtu.be/TfioDla_XPE
+* Tutorial: https://cryptodeeptech.ru/quantum-mining-reckoning
+* Tutorial: https://dzen.ru/video/watch/6b20ab631795c529d89df660
+* Google Colab: https://github.com/demining/CryptoDeepTools/tree/main/54QuantumMiningReckoning
+
+
+
+**What can actually recover a private key?**
+
+
+
+The article is clear: key recovery belongs to the discrete logarithm problem, solved by Shor's algorithm, not by Grover's search. The story of a quantum wallet attack is a story of resources: logical qubits, error correction, circuit depth and time.
+
+
+
+* [1. Quantum NISQ Miners and Proof-of-Work Energy Consumption: The Promise of Sweden-Scale Savings and Its Limits](https://keyhunters.ru/quantum-nisq-miners-and-proof-of-work-energy-the-promise-of-a-swedish-sized-savings-and-testing-its-limits/)
+
+
+
+* [2. Quantum SHA-256 Mining: Where Demonstration Ends and the Promise of Energy Advantage Begins](https://keyhunters.ru/quantum-sha-256-mining-where-the-demo-ends-and-the-energy-promise-begins/)
+
+
+
+* [3. Hybrid Quantum–Classical Search: The Cost of a Hash and Bitcoin Security in a World Where Quantum Queries Are Not Yet Free](https://keyhunters.ru/hybrid-quantum-classical-search-the-price-of-hash-and-bitcoin-security-in-a-world-where-quantum-queries-are-not-yet-free/)
+
+
+
+* [4. The Square Root and the Price of a Block: Where Does the Advantage of Quantum Bitcoin Mining End?](https://keyhunters.ru/square-root-and-block-price-where-does-bitcoins-quantum-mining-advantage-end/)
+
+
+
+* [5. Quantum Randomness Without Faster Mining: What QRNG Can Actually Offer Bitcoin](https://keyhunters.ru/quantum-randomness-without-mining-speedup-what-qrng-can-really-bring-to-bitcoin/)
+
+
+
+**The story of quantum mining:**
+Mining asks a different question: find a block header whose double `SHA-256` hash falls below a target. Here the central tool is amplitude amplification (Grover), which offers a square-root reduction in queries, not a break of cryptography. But a square root of queries is not a square root of seconds, joules or dollars. Each iteration needs a reversible oracle, diffusion and error correction. 
+
+**Auditing the energy promise:**
+Claims that NISQ miners could save "a country's worth" of electricity, with comparisons to Sweden, fall apart under arithmetic audit. A `3010` W device running `600` seconds uses `1,806,000` J, yet that is not the energy per successful block for a single miner. The Landauer limit is a theoretical floor, not a meter reading. 
+
+**Quantum SHA-256: a circuit is not a miner:**
+Small gate tests or one compression function are progress, but not a full mining oracle. `SHA-256` needs nonlinear logic such as Toffoli gates, carries and working registers. 
+
+**Hybrid search and the race for a block:**
+Real attackers have two budgets: classical queries and coherent quantum queries. The hybrid bound shows linear growth in the classical budget and quadratic growth in the quantum one. Short coherence windows can demand huge fleets, and a competing block can ruin a search. 
+
+**Quantum random number generators:**
+A QRNG supplies entropy; it does not create superposition inside `SHA-256`, lower the target or speed up hashing. Its value is infrastructure: independent initialization and secure seeds. 
+
+**Impact on the Bitcoin ecosystem:**
+The research separates four layers of proof: arithmetic audit, simulation, logical circuit and hardware experiment. This is how cryptanalysis should evaluate the future of Proof-of-Work, signatures and cryptography. 
+
+**EDUCATIONAL & SECURITY RESEARCH**
+
+This research is presented for educational purposes and to assist cryptocurrency security researchers in understanding attack mechanisms, identifying vulnerable implementations, and developing stronger protection mechanisms. 
+
+---
+
 
 
 
